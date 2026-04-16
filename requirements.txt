@@ -1,20 +1,53 @@
-# Web Framework and Server
+# -------------------------------
+# Web Framework & Server
+# -------------------------------
 fastapi
-python-multipart
 uvicorn
+python-multipart
 
-# Environment and Utilities
+# -------------------------------
+# Data Validation
+# -------------------------------
+pydantic
+
+# -------------------------------
+# Environment Variables
+# -------------------------------
 python-dotenv
+
+# -------------------------------
+# HTTP Requests (LLM API calls)
+# -------------------------------
 requests
 
-# Data and Image Processing
+# -------------------------------
+# Image Processing
+# -------------------------------
 pillow
-numpy
 
-# Machine Learning (Core)
+# -------------------------------
+# ML / Deep Learning
+# -------------------------------
 torch
 torchvision
 
-# Database (If using a specific library like SQLAlchemy or Peewee, add it here)
-# Since your script imports custom functions from 'database.py', 
-# ensure any DB driver like 'sqlite3' (built-in) or 'psycopg2' is installed.
+# -------------------------------
+# Data Handling
+# -------------------------------
+numpy
+
+# -------------------------------
+# Database
+# -------------------------------
+# sqlite3 is built-in → no need to add
+
+# -------------------------------
+# CORS (used in FastAPI)
+# -------------------------------
+# included via fastapi, no separate install needed
+
+# -------------------------------
+# Optional (Recommended)
+# -------------------------------
+# For better performance/logging/debugging
+python-json-logger
