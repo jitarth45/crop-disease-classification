@@ -38,7 +38,7 @@ def init_db():
 # Demo credentials
 DEMO_USER = {
     "username": "admin@gmail.com",
-    "password": "admin123"
+    "password": "Efive123"
 }
 
 
