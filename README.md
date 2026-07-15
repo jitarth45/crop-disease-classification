@@ -344,8 +344,8 @@ This project is licensed under the MIT License.
 
 **Jitarth Vaishnav**
 
-GitHub: https://github.com/your-github-username
+GitHub: https://github.com/jitarth45
 
-LinkedIn: https://linkedin.com/in/your-linkedin
+LinkedIn: https://www.linkedin.com/in/jitarth-vaishnav-89613b281/
 
 ---
